@@ -57,12 +57,16 @@ h2::after{content:"";display:block;width:34px;height:1px;background:var(--gold);
   min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;
   justify-content:flex-end;text-align:center;padding:0 var(--pad) 13vh;position:relative;
 }
+.hero-in{position:relative;padding:54px 0 10px;width:100%;max-width:420px}
+.hero-in::before{content:"";position:absolute;inset:-40px -30px -30px -30px;pointer-events:none;z-index:-1;
+  background:radial-gradient(60% 58% at 50% 52%,rgba(2,6,10,.93) 0%,rgba(2,6,10,.82) 45%,rgba(2,6,10,0) 100%)}
 .hero h1{
   font-family:'Amiri',serif;font-weight:700;
   font-size:clamp(80px,27vw,140px);line-height:1.0;letter-spacing:0;
   margin:0;color:var(--cream);
 }
 .hero h1 span{display:block}
+.hero-in{z-index:0}
 .hero .rule{width:42px;height:1px;background:var(--gold);margin:26px auto 20px;opacity:.9}
 .hero p{
   margin:0;font-size:15.5px;line-height:1.9;color:var(--dim);max-width:27ch;font-weight:300;
@@ -74,7 +78,7 @@ h2::after{content:"";display:block;width:34px;height:1px;background:var(--gold);
 .channels{padding-block:5vh 3vh}
 .ch{
   display:flex;flex-direction:column;justify-content:center;
-  min-height:44vh;padding-block:30px;padding-inline:var(--pad);position:relative;
+  min-height:100vh;min-height:100svh;padding-block:0;padding-inline:var(--pad);position:relative;
 }
 .ch .meta{display:flex;align-items:center;gap:12px;margin-bottom:16px}
 .ch .meta::before{content:"";display:inline-block;width:16px;height:1px;background:var(--gold);opacity:.75}
@@ -106,15 +110,15 @@ h2::after{content:"";display:block;width:34px;height:1px;background:var(--gold);
 }
 .pr .go{display:inline-block;margin-inline-start:10px;font-size:14px;color:var(--gold);opacity:.55;transition:transform .35s ease,opacity .35s ease}
 .pr .d{display:block;margin-top:9px;font-size:14.5px;line-height:1.75;color:var(--dim);max-width:25ch}
-.p1 .n{font-size:41px}
-.p2 .n{font-size:34px}
-.p3 .n{font-size:34px}
-.p4 .n{font-size:30px}
-.p5 .n{font-size:37px}
-.p2{padding-inline-start:calc(var(--pad) + 34px)}
-.p3{padding-inline-start:calc(var(--pad) + 12px)}
-.p4{padding-inline-start:calc(var(--pad) + 46px)}
-.p5{padding-inline-start:calc(var(--pad) + 6px)}
+.p1 .n{font-size:clamp(30px,9.6vw,40px)}
+.p2 .n{font-size:clamp(26px,8.6vw,34px)}
+.p3 .n{font-size:clamp(26px,8.6vw,34px)}
+.p4 .n{font-size:clamp(24px,7.8vw,30px)}
+.p5 .n{font-size:clamp(28px,9.2vw,37px)}
+.p2{padding-inline-start:calc(var(--pad) + 9%)}
+.p3{padding-inline-start:calc(var(--pad) + 3%)}
+.p4{padding-inline-start:calc(var(--pad) + 12%)}
+.p5{padding-inline-start:calc(var(--pad) + 2%)}
 a.pr:hover .go,a.pr:focus-visible .go{transform:translateX(-6px);opacity:1}
 a.pr:hover .n{color:#FFFDF6}
 
@@ -218,27 +222,27 @@ a.pr:hover .n{color:#FFFDF6}
     <a class="ch rv" href="https://www.youtube.com/@wazekker0" target="_blank" rel="noopener" aria-label="افتح قناة وذّكر على يوتيوب">
       <span class="meta"><span class="kind">يوتيوب</span><bdi class="hd" dir="ltr">@wazekker0</bdi></span>
       <span class="nm">وذّكر</span>
-      <span class="cap">آيات بصوت المنشاوي وأبو بكر الشاطري <span class="go" aria-hidden="true">←</span></span>
+      <span class="cap">آيات بصوت المنشاوي وأبو بكر الشاطري</span>
     </a>
 <a class="ch rv" href="https://www.tiktok.com/@sakan.v" target="_blank" rel="noopener" aria-label="افتح حساب سكن على تيك توك">
       <span class="meta"><span class="kind">تيك توك</span><bdi class="hd" dir="ltr">@sakan.v</bdi></span>
       <span class="nm">سكن</span>
-      <span class="cap">آياتٌ تُتلى، دقيقة لهدوء قلبك <span class="go" aria-hidden="true">←</span></span>
+      <span class="cap">آياتٌ تُتلى، دقيقة لهدوء قلبك</span>
     </a>
 <a class="ch rv" href="https://www.tiktok.com/@mohem523" target="_blank" rel="noopener" aria-label="افتح حساب محمد على تيك توك">
       <span class="meta"><span class="kind">تيك توك</span></span>
       <span class="nm"><bdi dir="ltr">@mohem523</bdi></span>
-      <span class="cap">أَلَمْ يَأْنِ لِلَّذِينَ آمَنُوا أَنْ تَخْشَعَ قُلُوبُهُمْ لِذِكْرِ اللَّهِ <span class="go" aria-hidden="true">←</span></span>
+      <span class="cap">أَلَمْ يَأْنِ لِلَّذِينَ آمَنُوا أَنْ تَخْشَعَ قُلُوبُهُمْ لِذِكْرِ اللَّهِ</span>
     </a>
 <a class="ch rv" href="https://www.youtube.com/@english3almashi" target="_blank" rel="noopener" aria-label="افتح قناة إنجليزي على الماشي">
       <span class="meta"><span class="kind">يوتيوب</span><bdi class="hd" dir="ltr">@english3almashi</bdi></span>
       <span class="nm">إنجليزي على الماشي</span>
-      <span class="cap">غلطة إنجليزي في كل فيديو، والصح بتاعها <span class="go" aria-hidden="true">←</span></span>
+      <span class="cap">غلطة إنجليزي في كل فيديو، والصح بتاعها</span>
     </a>
 <a class="ch rv" href="https://www.youtube.com/@liekeda" target="_blank" rel="noopener" aria-label="افتح قناة دماغك بيضحك عليك">
       <span class="meta"><span class="kind">يوتيوب</span><bdi class="hd" dir="ltr">@liekeda</bdi></span>
       <span class="nm">دماغك بيضحك عليك</span>
-      <span class="cap">أسئلة قصيرة عن دماغك وسلوكك <span class="go" aria-hidden="true">←</span></span>
+      <span class="cap">أسئلة قصيرة عن دماغك وسلوكك</span>
     </a>
   </section>
 
@@ -246,19 +250,19 @@ a.pr:hover .n{color:#FFFDF6}
     <h2>حاجات عملتها</h2>
     <div class="field">
       <a class="pr p1 rv" href="https://bio131-quiz.pages.dev/" target="_blank" rel="noopener" aria-label="افتح كويز BIO131"><span class="k">موقع</span>
-      <span class="n">كويز <bdi dir="ltr">BIO131</bdi><span class="go" aria-hidden="true">←</span></span>
+      <span class="n">كويز <bdi dir="ltr">BIO131</bdi></span>
       <span class="d">كويزات مراجعة لمحاضرات المادة</span></a>
 <a class="pr p2 rv" href="https://t.me/aslvideobot" target="_blank" rel="noopener" aria-label="افتح أصل الفيديو"><span class="k">بوت تليجرام</span>
-      <span class="n">أصل الفيديو<span class="go" aria-hidden="true">←</span></span>
+      <span class="n">أصل الفيديو</span>
       <span class="d">ابعت المقطع يرجّعلك الدرس</span></a>
 <a class="pr p3 rv" href="https://github.com/mohamed-shokr2007/mashghali/releases/latest" target="_blank" rel="noopener" aria-label="افتح كاسيت"><span class="k">تطبيق أندرويد</span>
-      <span class="n">كاسيت<span class="go" aria-hidden="true">←</span></span>
+      <span class="n">كاسيت</span>
       <span class="d">مشغّل صوت وفيديو كامل</span></a>
 <div class="pr p4 rv"><span class="k">بوت واتساب</span>
       <span class="n">رفيق</span>
       <span class="d">أوامر وألعاب في الجروب</span></div>
 <a class="pr p5 rv" href="https://mohamedshokr1.github.io/ersemha/" target="_blank" rel="noopener" aria-label="افتح ارسمها"><span class="k">لعبة</span>
-      <span class="n">ارسمها<span class="go" aria-hidden="true">←</span></span>
+      <span class="n">ارسمها</span>
       <span class="d">ارسم بإيدك والتطبيق يخمّن</span></a>
     </div>
   </section>
