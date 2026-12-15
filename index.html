@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#0B0D0C">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Scheherazade+New:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box}
 html,body{height:100%;margin:0}
@@ -53,7 +53,7 @@ h1 span{display:block}
 /* ayah */
 .ayah{display:flex;flex-direction:column;justify-content:center;text-align:center;padding:44px 28px 70px}
 .ayah .ref{font-size:11.5px;color:#E0B84C;letter-spacing:0;margin:0 0 22px}
-.ayah .v{font-family:'Amiri',serif;font-weight:400;font-size:28px;line-height:2.15;letter-spacing:0;word-spacing:0;margin:0;color:#FBF6EA;overflow-wrap:break-word}
+.ayah .v{font-family:'Scheherazade New',serif;font-weight:400;font-size:30px;line-height:2.4;letter-spacing:0;word-spacing:0;margin:0;color:#FBF6EA;overflow-wrap:break-word}
 .ayah .tf{font-size:15.5px;line-height:2.05;color:#BFC6BE;font-weight:300;margin:26px auto 0;max-width:27em;text-align:right}
 .ayah .src{font-size:11px;color:#79817A;margin:18px 0 0}
 /* chrome */
@@ -151,7 +151,7 @@ document.addEventListener('keydown',function(e){
   if(e.key==='ArrowUp'||e.key==='PageUp'){e.preventDefault();if(cur>0)secs[cur-1].scrollIntoView({behavior:'smooth'})}
 });
 function fit(){
-  var box=secs[secs.length-1],v=document.getElementById('v-text'),size=32,guard=0;
+  var box=secs[secs.length-1],v=document.getElementById('v-text'),size=30,guard=0;
   v.style.fontSize=size+'px';
   while((box.scrollHeight>box.clientHeight||v.scrollWidth>v.clientWidth)&&size>15&&guard<30){size-=1;v.style.fontSize=size+'px';guard++}
 }
