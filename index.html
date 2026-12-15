@@ -23,7 +23,7 @@ body{background:#0B0D0C;color:#F3ECDE;font-family:'IBM Plex Sans Arabic',sans-se
 .s.in > *:nth-child(4){transition-delay:.15s}
 /* hero */
 .hero{display:flex;flex-direction:column;justify-content:center}
-h1{font-family:'Amiri',serif;font-weight:700;font-size:clamp(66px,21vw,132px);line-height:.98;margin:0;color:#FBF6EA}
+h1{font-family:'Amiri',serif;font-weight:700;font-size:clamp(66px,21vw,132px);line-height:.95;margin:0;color:#FBF6EA;text-wrap:balance}
 h1 span{display:block}
 .hero p{font-size:15px;line-height:1.9;color:#9AA49D;font-weight:300;margin:26px 0 0;max-width:17em}
 .arrow{position:absolute;bottom:70px;inset-inline-start:50%;transform:translateX(50%);color:#E0B84C;animation:bob 2.4s ease-in-out infinite}
@@ -36,7 +36,8 @@ h1 span{display:block}
 .open{font-size:13px;color:#E0B84C;display:flex;align-items:center;gap:5px}
 .open svg{width:15px;height:15px}
 .ch .mid{display:block}
-.big{font-family:'Amiri',serif;font-weight:700;font-size:clamp(60px,22.5vw,150px);line-height:1.0;margin:0;color:#F7F1E5;padding-bottom:8px}
+.big[dir=ltr]{text-align:right}
+.big{font-family:'Amiri',serif;font-weight:700;font-size:clamp(60px,22.5vw,150px);line-height:.98;margin:0;color:#F7F1E5;padding-bottom:6px}
 .sub{font-size:14.5px;line-height:1.8;color:#9AA49D;font-weight:300;margin:20px 0 0;max-width:19em}
 /* projects */
 .work{display:grid;grid-template-rows:auto 1fr;gap:14px}
@@ -77,31 +78,31 @@ h1 span{display:block}
 <a class="s ch" href="https://www.youtube.com/@wazekker0">
 <span class="top"><span class="plat">يوتيوب</span><span class="open">افتح <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></span></span>
 <span class="mid"><h2 class="big">وذّكر</h2></span>
-<p class="sub">آية بتفسيرها كل يوم الساعة ٧</p>
+<p class="sub">آيات بصوت المنشاوي وأبو بكر الشاطري</p>
 </a>
 
 <a class="s ch" href="https://www.tiktok.com/@sakan.v">
 <span class="top"><span class="plat">تيك توك</span><span class="open">افتح <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></span></span>
 <span class="mid"><h2 class="big">سكن</h2></span>
-<p class="sub">آيات على صور ساكنة، بتلاوة هادية</p>
+<p class="sub">آياتٌ تُتلى، دقيقة لهدوء قلبك</p>
 </a>
 
 <a class="s ch" href="https://www.tiktok.com/@mohem523">
 <span class="top"><span class="plat">تيك توك</span><span class="open">افتح <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></span></span>
-<span class="mid"><h2 class="big">@mohem523</h2></span>
-<p class="sub">الحساب التاني: آيات مختارة بصوت شيوخ مختلفين</p>
+<span class="mid"><h2 class="big" dir="ltr">@mohem523</h2></span>
+<p class="sub">أَلَمْ يَأْنِ لِلَّذِينَ آمَنُوا أَنْ تَخْشَعَ قُلُوبُهُمْ لِذِكْرِ اللَّهِ</p>
 </a>
 
 <a class="s ch" href="https://www.youtube.com/@english3almashi">
 <span class="top"><span class="plat">يوتيوب</span><span class="open">افتح <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></span></span>
 <span class="mid"><h2 class="big">إنجليزي على الماشي</h2></span>
-<p class="sub">غلطة إنجليزي كل يوم في نص دقيقة</p>
+<p class="sub">غلطة إنجليزي في كل فيديو، والصح بتاعها</p>
 </a>
 
 <a class="s ch" href="https://www.youtube.com/@liekeda">
 <span class="top"><span class="plat">يوتيوب</span><span class="open">افتح <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></span></span>
 <span class="mid"><h2 class="big">دماغك بيضحك عليك</h2></span>
-<p class="sub">ليه دماغك بتضحك عليك؟ حاجات عن سلوكك</p>
+<p class="sub">أسئلة قصيرة عن دماغك وسلوكك</p>
 </a>
 
 <section class="s work">
@@ -152,8 +153,24 @@ function fit(){
   v.style.fontSize=size+'px';
   while((box.scrollHeight>box.clientHeight||v.scrollWidth>v.clientWidth)&&size>16&&guard<24){size-=1;v.style.fontSize=size+'px';guard++}
 }
-if(document.fonts&&document.fonts.ready){document.fonts.ready.then(function(){setTimeout(fit,60)})}else{setTimeout(fit,700)}
-window.addEventListener('resize',fit);
+function fitAll(){fitNames();fit()}
+if(document.fonts&&document.fonts.ready){document.fonts.ready.then(function(){setTimeout(fitAll,60);setTimeout(fitAll,600)})}else{setTimeout(fitAll,700)}
+window.addEventListener('resize',fitAll);
+
+function fitNames(){
+  secs.forEach(function(s){
+    var el=s.querySelector('h1')||s.querySelector('.big'); if(!el)return;
+    var hero=s.classList.contains('hero');
+    var maxH=s.clientHeight*(hero?.60:.55), size=hero?200:190, guard=0;
+    el.style.fontSize=size+'px';
+    while(size>40&&guard<70){
+      if(el.scrollHeight<=maxH&&el.scrollWidth<=el.clientWidth+1)break;
+      size-=3;el.style.fontSize=size+'px';guard++;
+    }
+  });
+}
+fitNames();
+
 </script>
 </body>
 </html>
